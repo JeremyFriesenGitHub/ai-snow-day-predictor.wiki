@@ -8,7 +8,6 @@ Welcome to the support guide for the A.I. Snow Day Predictor. We're here to help
 Before reaching out for support, we recommend the following steps to find a solution to common problems:
 
 - **Review the Documentation**: Many common questions and issues are covered in our [Wiki](https://github.com/JeremyFriesenGitHub/ai-snow-day-predictor/wiki) and [README](https://github.com/JeremyFriesenGitHub/ai-snow-day-predictor/blob/main/README.md).
-- **Check the FAQs**: Visit our [FAQs page](https://github.com/JeremyFriesenGitHub/ai-snow-day-predictor/wiki/FAQ) for answers to frequently asked questions.
 - **Search Issues**: Look through the [Issues](https://github.com/JeremyFriesenGitHub/ai-snow-day-predictor/issues) section of our GitHub repository to see if someone else has had a similar problem.
 
 ## How to Request Support
