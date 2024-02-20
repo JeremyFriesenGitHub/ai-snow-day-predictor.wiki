@@ -54,6 +54,7 @@ If you encounter issues during the installation, consider the following common t
 
 - **Docker Not Running**: Make sure the Docker daemon is running before you execute `docker-compose up`.
 - **Port Conflicts**: If the application fails to start due to port conflicts, check if another application is using the same port. You can change the port in the `docker-compose.yml` file if necessary.
+- **Youtube Tutorial**: Watch my Youtube tutorial [here](https://youtu.be/aaOx_7FFF3w) if you need further assistance!
 
 ## Next Steps
 
