@@ -16,27 +16,25 @@ Before you begin the installation process, ensure you have the following install
 
 Start by cloning the A.I. Snow Day Predictor repository to your local machine. Open a terminal or command prompt and run the following command:
 
-\`\`\`bash
-git clone https://github.com/YourUsername/ai-snow-day-predictor.git
-\`\`\`
-
-Make sure to replace `YourUsername` with the actual username where the repository is hosted.
+```bash
+git clone https://github.com/jeremyfriesengithub/ai-snow-day-predictor.git
+```
 
 ### 2. Navigate to the Project Directory
 
 Change to the project directory with the following command:
 
-\`\`\`bash
+```bash
 cd ai-snow-day-predictor
-\`\`\`
+```
 
 ### 3. Build and Run with Docker
 
 With Docker installed and running, you can now build and start the application using Docker Compose. Run the following command in the terminal:
 
-\`\`\`bash
+```bash
 docker-compose up --build
-\`\`\`
+```
 
 This command builds the Docker images and starts the containers defined in your `docker-compose.yml` file. The `--build` option ensures that Docker rebuilds the images if there have been any changes.
 
@@ -44,9 +42,9 @@ This command builds the Docker images and starts the containers defined in your 
 
 Once the containers are up and running, the A.I. Snow Day Predictor should be accessible through a web browser. By default, the application can be accessed at:
 
-\`\`\`
-http://localhost:8000
-\`\`\`
+```
+http://localhost:1234
+```
 
 Adjust the port number if your setup uses a different port.
 
