@@ -28,7 +28,7 @@ Thank you for your interest in contributing to the A.I. Snow Day Predictor! Cont
 
 ## Community and Conduct
 
-We aim to build a welcoming and inclusive community. All contributors are expected to follow the project's [Code of Conduct](https://github.com/JeremyFriesenGitHub/ai-snow-day-predictor/blob/main/CODE_OF_CONDUCT.md). Respectful, constructive, and collaborative interactions are the foundation of our community.
+We aim to build a welcoming and inclusive community. All contributors are expected to follow the project's [Code of Conduct](https://github.com/JeremyFriesenGitHub/ai-snow-day-predictor/blob/main/Security.md). Respectful, constructive, and collaborative interactions are the foundation of our community.
 
 ## Questions or Suggestions
 
